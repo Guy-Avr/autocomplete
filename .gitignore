@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+.pytest_cache__/
+
+.vscode/
+
+.env
+
+cache.pkl
+
+/Archive/*
+!Archive/.gitkeep
